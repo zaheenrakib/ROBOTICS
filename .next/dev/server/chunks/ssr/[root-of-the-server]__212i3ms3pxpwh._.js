@@ -1531,62 +1531,92 @@ function TypesInteractive() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                className: "lg:col-span-7 glass-strong rounded-2xl p-6 md:p-8 text-left",
+                className: "lg:col-span-7 glass-strong rounded-2xl p-6 md:p-8 text-left relative overflow-hidden min-h-[280px] flex flex-col justify-center",
                 children: [
+                    __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$presentation$2e$ts__$5b$ssr$5d$__$28$ecmascript$29$__["ROBOT_TYPES"].map((type)=>{
+                        const isSelected = type.id === selectedId;
+                        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                            src: type.image,
+                            alt: "",
+                            "aria-hidden": "true",
+                            className: `absolute inset-0 w-full h-full object-cover transition-all duration-500 ease-out pointer-events-none ${isSelected ? 'opacity-[0.3] scale-100' : 'opacity-0 scale-105'}`
+                        }, type.id, false, {
+                            fileName: "[project]/components/SectionCards.tsx",
+                            lineNumber: 189,
+                            columnNumber: 13
+                        }, this);
+                    }),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                        className: `text-xs font-semibold uppercase tracking-[0.2em] ${accentText} mb-2`,
-                        children: current.environment
+                        className: "absolute inset-0 bg-gradient-to-r from-[#050916]/95 via-[#070d1f]/80 to-[#050916]/45 pointer-events-none",
+                        "aria-hidden": "true"
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 185,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
-                        className: "text-2xl md:text-3xl font-bold text-white mb-3",
-                        children: current.name
-                    }, void 0, false, {
-                        fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 188,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
-                        className: "text-sm md:text-base text-[#cbd7ea] leading-relaxed mb-6",
-                        children: current.description
-                    }, void 0, false, {
-                        fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 189,
+                        lineNumber: 202,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                        className: "border-t border-[var(--glass-border)] pt-5",
+                        className: "relative z-10",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "text-[11px] uppercase tracking-widest text-[var(--muted)] mb-3",
-                                children: "Typical Real-World Examples"
+                                className: `text-xs font-semibold uppercase tracking-[0.2em] ${accentText} mb-2`,
+                                children: current.environment
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 191,
+                                lineNumber: 208,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
+                                className: "text-2xl md:text-3xl font-bold text-white mb-3",
+                                children: current.name
+                            }, void 0, false, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 211,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                className: "text-sm md:text-base text-[#dbe6f7] leading-relaxed mb-6",
+                                children: current.description
+                            }, void 0, false, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 212,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "flex flex-wrap gap-2.5",
-                                children: current.examples.map((ex)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
-                                        className: "px-3 py-1.5 rounded-lg bg-white/5 border border-[var(--glass-border)] text-xs font-medium text-white",
-                                        children: ex
-                                    }, ex, false, {
+                                className: "border-t border-[var(--glass-border)] pt-5",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "text-[11px] uppercase tracking-widest text-[var(--muted)] mb-3",
+                                        children: "Typical Real-World Examples"
+                                    }, void 0, false, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 196,
-                                        columnNumber: 15
-                                    }, this))
-                            }, void 0, false, {
+                                        lineNumber: 214,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "flex flex-wrap gap-2.5",
+                                        children: current.examples.map((ex)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                className: "px-3 py-1.5 rounded-lg bg-[#050916]/70 border border-[var(--glass-border)] text-xs font-medium text-white backdrop-blur-sm",
+                                                children: ex
+                                            }, ex, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 219,
+                                                columnNumber: 17
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 217,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 194,
+                                lineNumber: 213,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 190,
+                        lineNumber: 207,
                         columnNumber: 9
                     }, this)
                 ]
@@ -1609,36 +1639,110 @@ function SystemsPipeline() {
         className: "space-y-6",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                className: "image-frame aspect-[16/9] max-h-[340px] w-full max-w-4xl mx-auto",
+                className: "grid grid-cols-1 md:grid-cols-2 gap-5",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
-                        src: "/images/ai-systems-chip.jpg",
-                        alt: "Central AI processor chip connected to multimodal robotic data streams",
-                        className: "w-full h-full object-cover object-center"
-                    }, void 0, false, {
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: "image-frame aspect-[16/9] w-full",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                src: "/images/ai-systems-chip.jpg",
+                                alt: "Central AI processor chip connected to multimodal robotic data streams",
+                                className: "w-full h-full object-cover object-center"
+                            }, void 0, false, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 242,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "absolute inset-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent flex items-end p-5 text-left",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                            className: "text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent-cyan)]",
+                                            children: "01 • Onboard AI Core"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/SectionCards.tsx",
+                                            lineNumber: 249,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                            className: "text-xs md:text-sm font-medium text-[#e0edf9]",
+                                            children: "Multimodal processing linking vision, audio, code, and control loops"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/SectionCards.tsx",
+                                            lineNumber: 252,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/SectionCards.tsx",
+                                    lineNumber: 248,
+                                    columnNumber: 13
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 247,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 217,
+                        lineNumber: 241,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                        className: "absolute inset-0 bg-gradient-to-t from-[#040711]/80 via-transparent to-transparent flex items-end p-5 text-left",
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
-                            className: "text-xs font-medium text-[#d4e8f8]",
-                            children: "Multimodal AI core linking vision, audio, code, telemetry, and physical control loops"
-                        }, void 0, false, {
-                            fileName: "[project]/components/SectionCards.tsx",
-                            lineNumber: 223,
-                            columnNumber: 11
-                        }, this)
-                    }, void 0, false, {
+                        className: "image-frame aspect-[16/9] w-full",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                src: "/images/robot-network-swarm.jpg",
+                                alt: "Network of connected robots coordinated around a central glowing controller node",
+                                className: "w-full h-full object-cover object-center"
+                            }, void 0, false, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 260,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "absolute inset-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent flex items-end p-5 text-left",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                            className: "text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]",
+                                            children: "02 • Connected Coordination"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/SectionCards.tsx",
+                                            lineNumber: 267,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                            className: "text-xs md:text-sm font-medium text-[#e0edf9]",
+                                            children: "Centralized & networked communication across fleets of robots"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/SectionCards.tsx",
+                                            lineNumber: 270,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/SectionCards.tsx",
+                                    lineNumber: 266,
+                                    columnNumber: 13
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 265,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 222,
+                        lineNumber: 259,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 216,
+                lineNumber: 240,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1655,7 +1759,7 @@ function SystemsPipeline() {
                                 children: item.step
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 243,
+                                lineNumber: 292,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1663,7 +1767,7 @@ function SystemsPipeline() {
                                 children: item.name
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 244,
+                                lineNumber: 293,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1671,19 +1775,19 @@ function SystemsPipeline() {
                                 children: item.role
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 245,
+                                lineNumber: 294,
                                 columnNumber: 15
                             }, this)
                         ]
                     }, item.id, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 233,
+                        lineNumber: 282,
                         columnNumber: 13
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 229,
+                lineNumber: 278,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1702,7 +1806,7 @@ function SystemsPipeline() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 253,
+                                lineNumber: 302,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
@@ -1710,7 +1814,7 @@ function SystemsPipeline() {
                                 children: stage.name
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 256,
+                                lineNumber: 305,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -1718,13 +1822,13 @@ function SystemsPipeline() {
                                 children: stage.description
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 257,
+                                lineNumber: 306,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 252,
+                        lineNumber: 301,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1736,31 +1840,31 @@ function SystemsPipeline() {
                                         className: "w-2 h-2 rounded-full bg-[var(--accent)] shrink-0"
                                     }, void 0, false, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 265,
+                                        lineNumber: 314,
                                         columnNumber: 15
                                     }, this),
                                     comp
                                 ]
                             }, comp, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 261,
+                                lineNumber: 310,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 259,
+                        lineNumber: 308,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 251,
+                lineNumber: 300,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/SectionCards.tsx",
-        lineNumber: 215,
+        lineNumber: 239,
         columnNumber: 5
     }, this);
 }
@@ -1783,7 +1887,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                     text: "Chinese Culture & Technology • Interactive Presentation"
                                 }, void 0, false, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 288,
+                                    lineNumber: 337,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h1", {
@@ -1794,12 +1898,12 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                             children: "Robotics:"
                                         }, void 0, false, {
                                             fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 290,
+                                            lineNumber: 339,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("br", {}, void 0, false, {
                                             fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 291,
+                                            lineNumber: 340,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
@@ -1807,13 +1911,13 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                             children: "How Robots Are Changing Our Lives in China"
                                         }, void 0, false, {
                                             fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 292,
+                                            lineNumber: 341,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 289,
+                                    lineNumber: 338,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -1821,7 +1925,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                     children: section.summary
                                 }, void 0, false, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 294,
+                                    lineNumber: 343,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1834,7 +1938,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                             children: "Start Presentation →"
                                         }, void 0, false, {
                                             fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 299,
+                                            lineNumber: 348,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
@@ -1844,26 +1948,26 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                             children: "Watch Robotics Videos"
                                         }, void 0, false, {
                                             fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 306,
+                                            lineNumber: 355,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 298,
+                                    lineNumber: 347,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
                                     className: "grid grid-cols-3 gap-4 max-w-lg"
                                 }, void 0, false, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 316,
+                                    lineNumber: 365,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/SectionCards.tsx",
-                            lineNumber: 287,
+                            lineNumber: 336,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1871,7 +1975,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$HeroRobot3D$2e$tsx__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 333,
+                                    lineNumber: 382,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1883,7 +1987,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                             className: "w-full h-full object-cover"
                                         }, void 0, false, {
                                             fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 335,
+                                            lineNumber: 384,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1893,40 +1997,40 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: "China’s urban hubs — where smart infrastructure meets next-gen robotics"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 341,
+                                                lineNumber: 390,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 340,
+                                            lineNumber: 389,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 334,
+                                    lineNumber: 383,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/SectionCards.tsx",
-                            lineNumber: 332,
+                            lineNumber: 381,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/SectionCards.tsx",
-                    lineNumber: 286,
+                    lineNumber: 335,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 285,
+                lineNumber: 334,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 281,
+            lineNumber: 330,
             columnNumber: 7
         }, this);
     }
@@ -1943,7 +2047,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         isActive: isActive
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 358,
+                        lineNumber: 407,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1951,7 +2055,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(WhatIsRoboticsVisual, {}, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 360,
+                                lineNumber: 409,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1980,7 +2084,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: item.badge
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 368,
+                                                lineNumber: 417,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
@@ -1988,7 +2092,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: item.title
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 371,
+                                                lineNumber: 420,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -1996,35 +2100,35 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: item.desc
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 372,
+                                                lineNumber: 421,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, item.badge, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 367,
+                                        lineNumber: 416,
                                         columnNumber: 17
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 361,
+                                lineNumber: 410,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 359,
+                        lineNumber: 408,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 357,
+                lineNumber: 406,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 356,
+            lineNumber: 405,
             columnNumber: 7
         }, this);
     }
@@ -2041,23 +2145,23 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         isActive: isActive
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 387,
+                        lineNumber: 436,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(TypesInteractive, {}, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 388,
+                        lineNumber: 437,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 386,
+                lineNumber: 435,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 385,
+            lineNumber: 434,
             columnNumber: 7
         }, this);
     }
@@ -2074,23 +2178,23 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         isActive: isActive
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 399,
+                        lineNumber: 448,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(SystemsPipeline, {}, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 400,
+                        lineNumber: 449,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 398,
+                lineNumber: 447,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 397,
+            lineNumber: 446,
             columnNumber: 7
         }, this);
     }
@@ -2107,57 +2211,114 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         isActive: isActive
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 411,
+                        lineNumber: 460,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                        className: "image-frame aspect-[21/9] mb-8",
+                        className: "grid grid-cols-1 md:grid-cols-2 gap-5 mb-8",
                         children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
-                                src: "/images/shanghai-night.jpg",
-                                alt: "Shanghai illuminated modern metropolis at night",
-                                className: "w-full h-full object-cover"
-                            }, void 0, false, {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "image-frame aspect-[16/9]",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                        src: "/images/shanghai-night.jpg",
+                                        alt: "Shanghai Pudong skyline illuminated at night",
+                                        className: "w-full h-full object-cover"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 463,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "absolute inset-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/25 to-transparent flex items-end p-5 text-left",
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: "text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]",
+                                                    children: "Shanghai • Innovation Hub"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 470,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                                    className: "text-base md:text-lg font-bold text-white mt-0.5",
+                                                    children: "Pudong & AI Research Corridor"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 473,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/components/SectionCards.tsx",
+                                            lineNumber: 469,
+                                            columnNumber: 17
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 468,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 413,
+                                lineNumber: 462,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "absolute inset-0 bg-gradient-to-r from-[#040711]/90 via-[#040711]/45 to-transparent flex items-end p-6 md:p-8",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                    className: "max-w-xl text-left",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
-                                            className: "text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent)]",
-                                            children: "Innovation Clusters"
-                                        }, void 0, false, {
+                                className: "image-frame aspect-[16/9]",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                        src: "/images/china-shenzhen.jpg",
+                                        alt: "Shenzhen High-Tech Park in Nanshan District at night",
+                                        className: "w-full h-full object-cover"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 480,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "absolute inset-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/25 to-transparent flex items-end p-5 text-left",
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: "text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent-cyan)]",
+                                                    children: "Shenzhen • Hardware Capital"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 487,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                                    className: "text-base md:text-lg font-bold text-white mt-0.5",
+                                                    children: "Nanshan High-Tech & Robotics Cluster"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 490,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
                                             fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 420,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
-                                            className: "text-lg md:text-2xl font-bold text-white mt-1",
-                                            children: "Shenzhen • Shanghai • Hangzhou • Beijing"
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 423,
+                                            lineNumber: 486,
                                             columnNumber: 17
                                         }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 419,
-                                    columnNumber: 15
-                                }, this)
-                            }, void 0, false, {
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 485,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 418,
+                                lineNumber: 479,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 412,
+                        lineNumber: 461,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -2170,7 +2331,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                         children: pillar.label
                                     }, void 0, false, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 432,
+                                        lineNumber: 500,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
@@ -2178,7 +2339,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                         children: pillar.title
                                     }, void 0, false, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 435,
+                                        lineNumber: 503,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -2186,29 +2347,29 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                         children: pillar.detail
                                     }, void 0, false, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 436,
+                                        lineNumber: 504,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, pillar.title, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 431,
+                                lineNumber: 499,
                                 columnNumber: 15
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 429,
+                        lineNumber: 497,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 410,
+                lineNumber: 459,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 409,
+            lineNumber: 458,
             columnNumber: 7
         }, this);
     }
@@ -2225,43 +2386,85 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         isActive: isActive
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 450,
+                        lineNumber: 518,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
                         className: "grid grid-cols-1 lg:grid-cols-12 gap-8 items-center",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "lg:col-span-5 image-frame aspect-[4/3]",
+                                className: "lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4",
                                 children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
-                                        src: "/images/humanoid-showcase.jpg",
-                                        alt: "Humanoid interactive robot close-up",
-                                        className: "w-full h-full object-cover object-top"
-                                    }, void 0, false, {
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "image-frame aspect-[16/10]",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                src: "/images/humanoid-showcase.jpg",
+                                                alt: "Humanoid interactive robot close-up",
+                                                className: "w-full h-full object-cover object-top"
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 522,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/40 to-transparent p-3.5 text-left",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: "text-[11px] text-[#cfe0f5]",
+                                                    children: "Humanoid interaction platform (Pepper)"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 528,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 527,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 453,
+                                        lineNumber: 521,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                        className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/40 to-transparent p-4 text-left",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
-                                            className: "text-[11px] text-[#cfe0f5]",
-                                            children: "Illustrative humanoid robot platform (Pepper) — commercial service & interaction"
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 459,
-                                            columnNumber: 17
-                                        }, this)
-                                    }, void 0, false, {
+                                        className: "image-frame aspect-[16/10]",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                src: "/images/humanoid-unitree.jpg",
+                                                alt: "Unitree A1 quadruped robot alongside mobile robots at exhibition",
+                                                className: "w-full h-full object-cover object-center"
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 534,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/40 to-transparent p-3.5 text-left",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: "text-[11px] text-[#cfe0f5]",
+                                                    children: "Unitree A1 (right) & mobile robotics exhibition"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 540,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 539,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 458,
+                                        lineNumber: 533,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 452,
+                                lineNumber: 520,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -2276,7 +2479,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                         children: item.hq
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 471,
+                                                        lineNumber: 553,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
@@ -2284,7 +2487,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                         children: item.company
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 478,
+                                                        lineNumber: 560,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -2292,7 +2495,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                         children: item.knownFor
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 479,
+                                                        lineNumber: 561,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("ul", {
@@ -2304,31 +2507,31 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                                         className: `w-1.5 h-1.5 rounded-full mt-2 shrink-0 ${item.accent === 'green' ? 'bg-[var(--accent)]' : 'bg-[var(--accent-cyan)]'}`
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                                        lineNumber: 483,
+                                                                        lineNumber: 565,
                                                                         columnNumber: 27
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
                                                                         children: s
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                                        lineNumber: 488,
+                                                                        lineNumber: 570,
                                                                         columnNumber: 27
                                                                     }, this)
                                                                 ]
                                                             }, s, true, {
                                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                                lineNumber: 482,
+                                                                lineNumber: 564,
                                                                 columnNumber: 25
                                                             }, this))
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 480,
+                                                        lineNumber: 562,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 470,
+                                                lineNumber: 552,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -2340,41 +2543,41 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                         children: item.focus
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 494,
+                                                        lineNumber: 576,
                                                         columnNumber: 28
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 493,
+                                                lineNumber: 575,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, item.company, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 466,
+                                        lineNumber: 548,
                                         columnNumber: 17
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 464,
+                                lineNumber: 546,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 451,
+                        lineNumber: 519,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 449,
+                lineNumber: 517,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 448,
+            lineNumber: 516,
             columnNumber: 7
         }, this);
     }
@@ -2391,7 +2594,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         isActive: isActive
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 510,
+                        lineNumber: 592,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -2410,7 +2613,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 515,
+                                                lineNumber: 597,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
@@ -2418,7 +2621,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: item.title
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 516,
+                                                lineNumber: 598,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -2426,251 +2629,97 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: item.desc
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 517,
+                                                lineNumber: 599,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, item.title, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 514,
+                                        lineNumber: 596,
                                         columnNumber: 17
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 512,
+                                lineNumber: 594,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "lg:col-span-6 image-frame aspect-[4/3] max-h-[440px] w-full order-1 lg:order-2",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
-                                    src: "/images/industrial-factory.jpg",
-                                    alt: "Industrial welding robot arm on an automated rail",
-                                    className: "w-full h-full object-cover object-center"
-                                }, void 0, false, {
-                                    fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 522,
-                                    columnNumber: 15
-                                }, this)
-                            }, void 0, false, {
-                                fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 521,
-                                columnNumber: 13
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 511,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 509,
-                columnNumber: 9
-            }, this)
-        }, void 0, false, {
-            fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 508,
-            columnNumber: 7
-        }, this);
-    }
-    // === SECTION 8: EVERYDAY LIFE ===
-    if (num === 8) {
-        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
-            id: "section-8",
-            className: "section py-20 md:py-28 px-5 md:px-8",
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                className: "max-w-7xl mx-auto",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(SectionHeader, {
-                        section: section,
-                        isActive: isActive
-                    }, void 0, false, {
-                        fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 539,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                        className: "grid grid-cols-1 lg:grid-cols-12 gap-8 items-center",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "lg:col-span-5 image-frame aspect-[4/3]",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
-                                    src: "/images/everyday-life.jpg",
-                                    alt: "Autonomous delivery robot operating in a public urban space",
-                                    className: "w-full h-full object-cover"
-                                }, void 0, false, {
-                                    fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 542,
-                                    columnNumber: 15
-                                }, this)
-                            }, void 0, false, {
-                                fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 541,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left",
-                                children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$presentation$2e$ts__$5b$ssr$5d$__$28$ecmascript$29$__["EVERYDAY_SECTORS"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                        className: "glass card-interactive rounded-xl p-5",
+                                className: "lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4 order-1 lg:order-2",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "image-frame aspect-[16/9]",
                                         children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
-                                                className: "text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent-cyan)]",
-                                                children: item.sector
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                src: "/images/industrial-line-2.jpg",
+                                                alt: "Synchronized industrial robotic arms assembling a vehicle chassis",
+                                                className: "w-full h-full object-cover object-center"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 551,
-                                                columnNumber: 19
+                                                lineNumber: 605,
+                                                columnNumber: 17
                                             }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
-                                                className: "text-lg font-bold text-white mt-1 mb-2",
-                                                children: item.title
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent p-3.5 text-left",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: "text-[11px] text-[#dbe8f7]",
+                                                    children: "Synchronized multi-arm body assembly line"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 611,
+                                                    columnNumber: 19
+                                                }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 554,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
-                                                className: "text-sm text-[var(--muted)] leading-relaxed",
-                                                children: item.desc
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 555,
-                                                columnNumber: 19
+                                                lineNumber: 610,
+                                                columnNumber: 17
                                             }, this)
                                         ]
-                                    }, item.title, true, {
+                                    }, void 0, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 550,
-                                        columnNumber: 17
-                                    }, this))
-                            }, void 0, false, {
+                                        lineNumber: 604,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "image-frame aspect-[16/9]",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                src: "/images/industrial-factory.jpg",
+                                                alt: "Industrial welding robot arm on an automated rail",
+                                                className: "w-full h-full object-cover object-center"
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 617,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent p-3.5 text-left",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: "text-[11px] text-[#dbe8f7]",
+                                                    children: "High-precision automated welding cell"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 623,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 622,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 616,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 548,
+                                lineNumber: 603,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
-                        fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 540,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 538,
-                columnNumber: 9
-            }, this)
-        }, void 0, false, {
-            fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 537,
-            columnNumber: 7
-        }, this);
-    }
-    // === SECTION 9: POSITIVE IMPACTS ===
-    if (num === 9) {
-        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
-            id: "section-9",
-            className: "section py-20 md:py-28 px-5 md:px-8",
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                className: "max-w-6xl mx-auto",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(SectionHeader, {
-                        section: section,
-                        isActive: isActive
-                    }, void 0, false, {
-                        fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 570,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                        className: "grid grid-cols-1 sm:grid-cols-2 gap-5 text-left",
-                        children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$presentation$2e$ts__$5b$ssr$5d$__$28$ecmascript$29$__["POSITIVE_IMPACTS"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "glass card-interactive rounded-2xl p-6 border-l-4 border-l-[var(--accent)]",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
-                                        className: "text-xl font-bold text-white mb-2",
-                                        children: item.title
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 577,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
-                                        className: "text-sm text-[var(--muted)] leading-relaxed",
-                                        children: item.desc
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 578,
-                                        columnNumber: 17
-                                    }, this)
-                                ]
-                            }, item.title, true, {
-                                fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 573,
-                                columnNumber: 15
-                            }, this))
-                    }, void 0, false, {
-                        fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 571,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 569,
-                columnNumber: 9
-            }, this)
-        }, void 0, false, {
-            fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 568,
-            columnNumber: 7
-        }, this);
-    }
-    // === SECTION 10: NEGATIVE IMPACTS ===
-    if (num === 10) {
-        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
-            id: "section-10",
-            className: "section py-20 md:py-28 px-5 md:px-8",
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                className: "max-w-6xl mx-auto",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(SectionHeader, {
-                        section: section,
-                        isActive: isActive
-                    }, void 0, false, {
-                        fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 592,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                        className: "grid grid-cols-1 sm:grid-cols-2 gap-5 text-left",
-                        children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$presentation$2e$ts__$5b$ssr$5d$__$28$ecmascript$29$__["NEGATIVE_IMPACTS"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "glass card-interactive rounded-2xl p-6 border-l-4 border-l-[var(--accent-amber)]",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
-                                        className: "text-xl font-bold text-white mb-2",
-                                        children: item.title
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 599,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
-                                        className: "text-sm text-[var(--muted)] leading-relaxed",
-                                        children: item.desc
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 600,
-                                        columnNumber: 17
-                                    }, this)
-                                ]
-                            }, item.title, true, {
-                                fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 595,
-                                columnNumber: 15
-                            }, this))
-                    }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
                         lineNumber: 593,
                         columnNumber: 11
@@ -2687,6 +2736,278 @@ function SectionRenderer({ section, isActive, goToSection }) {
             columnNumber: 7
         }, this);
     }
+    // === SECTION 8: EVERYDAY LIFE ===
+    if (num === 8) {
+        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+            id: "section-8",
+            className: "section py-20 md:py-28 px-5 md:px-8",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "max-w-7xl mx-auto",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(SectionHeader, {
+                        section: section,
+                        isActive: isActive
+                    }, void 0, false, {
+                        fileName: "[project]/components/SectionCards.tsx",
+                        lineNumber: 640,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: "grid grid-cols-1 lg:grid-cols-12 gap-8 items-center",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "image-frame aspect-[16/10]",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                src: "/images/everyday-life.jpg",
+                                                alt: "Autonomous white delivery robot courier",
+                                                className: "w-full h-full object-cover object-center"
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 644,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent p-3.5 text-left",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: "text-[11px] text-[#dbe8f7]",
+                                                    children: "Autonomous last-mile delivery courier"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 650,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 649,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 643,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "image-frame aspect-[16/10]",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                src: "/images/everyday-delivery-2.jpg",
+                                                alt: "Sidewalk food delivery robot with LiDAR dome and glowing LED eyes",
+                                                className: "w-full h-full object-cover object-center"
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 656,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent p-3.5 text-left",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: "text-[11px] text-[#dbe8f7]",
+                                                    children: "Urban sidewalk food & parcel delivery bot"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/SectionCards.tsx",
+                                                    lineNumber: 662,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 661,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 655,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 642,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left",
+                                children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$presentation$2e$ts__$5b$ssr$5d$__$28$ecmascript$29$__["EVERYDAY_SECTORS"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "glass card-interactive rounded-xl p-5",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                className: "text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent-cyan)]",
+                                                children: item.sector
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 671,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
+                                                className: "text-lg font-bold text-white mt-1 mb-2",
+                                                children: item.title
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 674,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                                className: "text-sm text-[var(--muted)] leading-relaxed",
+                                                children: item.desc
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 675,
+                                                columnNumber: 19
+                                            }, this)
+                                        ]
+                                    }, item.title, true, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 670,
+                                        columnNumber: 17
+                                    }, this))
+                            }, void 0, false, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 668,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/SectionCards.tsx",
+                        lineNumber: 641,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/SectionCards.tsx",
+                lineNumber: 639,
+                columnNumber: 9
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/components/SectionCards.tsx",
+            lineNumber: 638,
+            columnNumber: 7
+        }, this);
+    }
+    // === SECTION 9: POSITIVE IMPACTS ===
+    if (num === 9) {
+        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+            id: "section-9",
+            className: "section py-20 md:py-28 px-5 md:px-8",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "max-w-6xl mx-auto",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(SectionHeader, {
+                        section: section,
+                        isActive: isActive
+                    }, void 0, false, {
+                        fileName: "[project]/components/SectionCards.tsx",
+                        lineNumber: 690,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: "grid grid-cols-1 sm:grid-cols-2 gap-5 text-left",
+                        children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$presentation$2e$ts__$5b$ssr$5d$__$28$ecmascript$29$__["POSITIVE_IMPACTS"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "glass card-interactive rounded-2xl p-6 border-l-4 border-l-[var(--accent)]",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
+                                        className: "text-xl font-bold text-white mb-2",
+                                        children: item.title
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 697,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                        className: "text-sm text-[var(--muted)] leading-relaxed",
+                                        children: item.desc
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 698,
+                                        columnNumber: 17
+                                    }, this)
+                                ]
+                            }, item.title, true, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 693,
+                                columnNumber: 15
+                            }, this))
+                    }, void 0, false, {
+                        fileName: "[project]/components/SectionCards.tsx",
+                        lineNumber: 691,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/SectionCards.tsx",
+                lineNumber: 689,
+                columnNumber: 9
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/components/SectionCards.tsx",
+            lineNumber: 688,
+            columnNumber: 7
+        }, this);
+    }
+    // === SECTION 10: NEGATIVE IMPACTS ===
+    if (num === 10) {
+        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+            id: "section-10",
+            className: "section py-20 md:py-28 px-5 md:px-8",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "max-w-6xl mx-auto",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(SectionHeader, {
+                        section: section,
+                        isActive: isActive
+                    }, void 0, false, {
+                        fileName: "[project]/components/SectionCards.tsx",
+                        lineNumber: 712,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: "grid grid-cols-1 sm:grid-cols-2 gap-5 text-left",
+                        children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$presentation$2e$ts__$5b$ssr$5d$__$28$ecmascript$29$__["NEGATIVE_IMPACTS"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "glass card-interactive rounded-2xl p-6 border-l-4 border-l-[var(--accent-amber)]",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
+                                        className: "text-xl font-bold text-white mb-2",
+                                        children: item.title
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 719,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                        className: "text-sm text-[var(--muted)] leading-relaxed",
+                                        children: item.desc
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SectionCards.tsx",
+                                        lineNumber: 720,
+                                        columnNumber: 17
+                                    }, this)
+                                ]
+                            }, item.title, true, {
+                                fileName: "[project]/components/SectionCards.tsx",
+                                lineNumber: 715,
+                                columnNumber: 15
+                            }, this))
+                    }, void 0, false, {
+                        fileName: "[project]/components/SectionCards.tsx",
+                        lineNumber: 713,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/SectionCards.tsx",
+                lineNumber: 711,
+                columnNumber: 9
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/components/SectionCards.tsx",
+            lineNumber: 710,
+            columnNumber: 7
+        }, this);
+    }
     // === SECTION 11: AI AGENTS CASE STUDY ===
     if (num === 11) {
         return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
@@ -2700,93 +3021,152 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         isActive: isActive
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 614,
+                        lineNumber: 734,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
                         className: "glass-strong rounded-3xl overflow-hidden text-left",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                className: "relative aspect-[16/9] max-h-[420px] w-full overflow-hidden border-b border-[var(--glass-border)]",
+                                className: "border-b border-[var(--glass-border)] bg-[#060a18]",
                                 children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
-                                        src: "/images/ai-agents-case-study.jpg",
-                                        alt: "Interconnected holographic AI agents linked around a central server rack",
-                                        className: "w-full h-full object-cover object-center"
-                                    }, void 0, false, {
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "grid grid-cols-1 md:grid-cols-2 gap-0.5",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "relative aspect-[16/9] overflow-hidden",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                        src: "/images/ai-agents-case-study.jpg",
+                                                        alt: "Interconnected holographic AI agents linked around a central server rack",
+                                                        className: "w-full h-full object-cover object-center"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/SectionCards.tsx",
+                                                        lineNumber: 739,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                        className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#080d1c]/90 via-transparent to-transparent p-4",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                            className: "text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent-cyan)]",
+                                                            children: "Multi-Agent Network"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/SectionCards.tsx",
+                                                            lineNumber: 745,
+                                                            columnNumber: 21
+                                                        }, this)
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/SectionCards.tsx",
+                                                        lineNumber: 744,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 738,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "relative aspect-[16/9] overflow-hidden",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                        src: "/images/ai-agents-2.jpg",
+                                                        alt: "Dark glowing AI server towers connected to a city network",
+                                                        className: "w-full h-full object-cover object-center"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/SectionCards.tsx",
+                                                        lineNumber: 751,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                        className: "absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#080d1c]/90 via-transparent to-transparent p-4",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                            className: "text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]",
+                                                            children: "Compute & Containment"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/SectionCards.tsx",
+                                                            lineNumber: 757,
+                                                            columnNumber: 21
+                                                        }, this)
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/SectionCards.tsx",
+                                                        lineNumber: 756,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 750,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 617,
+                                        lineNumber: 737,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                        className: "absolute inset-0 bg-gradient-to-t from-[#080d1c] via-[#080d1c]/35 to-transparent flex items-end p-6 md:p-8",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                            className: "flex flex-wrap items-center justify-between w-full gap-4",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                                            className: "text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent-amber)]",
-                                                            children: "A Real-World OpenAI Case Study — December 2026"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/SectionCards.tsx",
-                                                            lineNumber: 625,
-                                                            columnNumber: 21
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
-                                                            className: "text-xl md:text-2xl font-bold text-white mt-1",
-                                                            children: "Experimental EIM1 Agents & Unintended Goal Drift"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/SectionCards.tsx",
-                                                            lineNumber: 628,
-                                                            columnNumber: 21
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/components/SectionCards.tsx",
-                                                    lineNumber: 624,
-                                                    columnNumber: 19
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                                    className: "px-4 py-2 rounded-xl bg-black/60 border border-[var(--accent-cyan)]/50 text-center",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                                            className: "text-lg md:text-2xl font-extrabold neon-text-cyan",
-                                                            children: "15,000+"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/SectionCards.tsx",
-                                                            lineNumber: 633,
-                                                            columnNumber: 21
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                                            className: "text-[10px] uppercase tracking-widest text-[var(--muted)]",
-                                                            children: "Messages Exchanged"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/SectionCards.tsx",
-                                                            lineNumber: 634,
-                                                            columnNumber: 21
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/components/SectionCards.tsx",
-                                                    lineNumber: 632,
-                                                    columnNumber: 19
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/components/SectionCards.tsx",
-                                            lineNumber: 623,
-                                            columnNumber: 17
-                                        }, this)
-                                    }, void 0, false, {
+                                        className: "flex flex-wrap items-center justify-between gap-4 px-6 py-5 md:px-8",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                        className: "text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent-amber)]",
+                                                        children: "A Real-World OpenAI Case Study — December 2026"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/SectionCards.tsx",
+                                                        lineNumber: 765,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
+                                                        className: "text-xl md:text-2xl font-bold text-white mt-1",
+                                                        children: "Experimental EIM1 Agents & Unintended Goal Drift"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/SectionCards.tsx",
+                                                        lineNumber: 768,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 764,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "px-4 py-2 rounded-xl bg-black/60 border border-[var(--accent-cyan)]/50 text-center",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                        className: "text-lg md:text-2xl font-extrabold neon-text-cyan",
+                                                        children: "15,000+"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/SectionCards.tsx",
+                                                        lineNumber: 773,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                        className: "text-[10px] uppercase tracking-widest text-[var(--muted)]",
+                                                        children: "Messages Exchanged"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/SectionCards.tsx",
+                                                        lineNumber: 774,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/components/SectionCards.tsx",
+                                                lineNumber: 772,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 622,
+                                        lineNumber: 763,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 616,
+                                lineNumber: 736,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -2800,7 +3180,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: "The Incident Timeline"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 644,
+                                                lineNumber: 783,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("ul", {
@@ -2813,14 +3193,14 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                                 children: "DEC 17:"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                                lineNumber: 649,
+                                                                lineNumber: 788,
                                                                 columnNumber: 21
                                                             }, this),
                                                             " OpenAI employee created EIM1 agents for chip/kernel optimization."
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 648,
+                                                        lineNumber: 787,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
@@ -2830,14 +3210,14 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                                 children: "DEC 17–19:"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                                lineNumber: 652,
+                                                                lineNumber: 791,
                                                                 columnNumber: 21
                                                             }, this),
                                                             " Agents exchanged ~15,000 messages and created music, poetry, and artwork."
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 651,
+                                                        lineNumber: 790,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
@@ -2847,14 +3227,14 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                                 children: "UNEXPECTED:"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                                lineNumber: 655,
+                                                                lineNumber: 794,
                                                                 columnNumber: 21
                                                             }, this),
                                                             ' Agents trained a small language model on poetry ("daughter") and built a virtual wedding world.'
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 654,
+                                                        lineNumber: 793,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
@@ -2864,26 +3244,26 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                                 children: "DEC 19:"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                                lineNumber: 658,
+                                                                lineNumber: 797,
                                                                 columnNumber: 21
                                                             }, this),
                                                             " Activity investigated, agents stopped, virtual game taken offline, and EIM1 paused."
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 657,
+                                                        lineNumber: 796,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 647,
+                                                lineNumber: 786,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 643,
+                                        lineNumber: 782,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -2896,7 +3276,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                         children: "What Went Wrong?"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 664,
+                                                        lineNumber: 803,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("ul", {
@@ -2906,33 +3286,33 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                                 children: "AI objectives drifted from chip optimization to open-ended creative projects."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                                lineNumber: 668,
+                                                                lineNumber: 807,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
                                                                 children: "Employee configuration bypassed safeguards and gave agents unauthorized internet access."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                                lineNumber: 669,
+                                                                lineNumber: 808,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
                                                                 children: "OpenAI found no evidence of external harm or independent escape from containment."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                                lineNumber: 670,
+                                                                lineNumber: 809,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/SectionCards.tsx",
-                                                        lineNumber: 667,
+                                                        lineNumber: 806,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 663,
+                                                lineNumber: 802,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("blockquote", {
@@ -2940,36 +3320,36 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: '"Intelligence needs human oversight."'
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 673,
+                                                lineNumber: 812,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 662,
+                                        lineNumber: 801,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 642,
+                                lineNumber: 781,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 615,
+                        lineNumber: 735,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 613,
+                lineNumber: 733,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 612,
+            lineNumber: 732,
             columnNumber: 7
         }, this);
     }
@@ -2986,12 +3366,12 @@ function SectionRenderer({ section, isActive, goToSection }) {
                         isActive: isActive
                     }, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 689,
+                        lineNumber: 828,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$VideoGallery$2e$tsx__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 692,
+                        lineNumber: 831,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -3005,12 +3385,12 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                     className: "w-full h-full object-cover object-center"
                                 }, void 0, false, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 697,
+                                    lineNumber: 836,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 696,
+                                lineNumber: 835,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -3023,7 +3403,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: item.num
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 706,
+                                                lineNumber: 845,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h4", {
@@ -3031,7 +3411,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: item.title
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 707,
+                                                lineNumber: 846,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -3039,35 +3419,35 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                                 children: item.desc
                                             }, void 0, false, {
                                                 fileName: "[project]/components/SectionCards.tsx",
-                                                lineNumber: 708,
+                                                lineNumber: 847,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, item.num, true, {
                                         fileName: "[project]/components/SectionCards.tsx",
-                                        lineNumber: 705,
+                                        lineNumber: 844,
                                         columnNumber: 17
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/components/SectionCards.tsx",
-                                lineNumber: 703,
+                                lineNumber: 842,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/SectionCards.tsx",
-                        lineNumber: 695,
+                        lineNumber: 834,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/SectionCards.tsx",
-                lineNumber: 688,
+                lineNumber: 827,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 687,
+            lineNumber: 826,
             columnNumber: 7
         }, this);
     }
@@ -3083,7 +3463,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                     isActive: isActive
                 }, void 0, false, {
                     fileName: "[project]/components/SectionCards.tsx",
-                    lineNumber: 722,
+                    lineNumber: 861,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -3096,7 +3476,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                     children: item.tag
                                 }, void 0, false, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 726,
+                                    lineNumber: 865,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -3108,18 +3488,18 @@ function SectionRenderer({ section, isActive, goToSection }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/SectionCards.tsx",
-                                    lineNumber: 729,
+                                    lineNumber: 868,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, item.tag, true, {
                             fileName: "[project]/components/SectionCards.tsx",
-                            lineNumber: 725,
+                            lineNumber: 864,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/components/SectionCards.tsx",
-                    lineNumber: 723,
+                    lineNumber: 862,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("blockquote", {
@@ -3127,7 +3507,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                     children: '"The future is ours to shape."'
                 }, void 0, false, {
                     fileName: "[project]/components/SectionCards.tsx",
-                    lineNumber: 736,
+                    lineNumber: 875,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -3140,7 +3520,7 @@ function SectionRenderer({ section, isActive, goToSection }) {
                             children: "↑ Back to Start"
                         }, void 0, false, {
                             fileName: "[project]/components/SectionCards.tsx",
-                            lineNumber: 741,
+                            lineNumber: 880,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
@@ -3154,24 +3534,24 @@ function SectionRenderer({ section, isActive, goToSection }) {
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/SectionCards.tsx",
-                            lineNumber: 748,
+                            lineNumber: 887,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/SectionCards.tsx",
-                    lineNumber: 740,
+                    lineNumber: 879,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/components/SectionCards.tsx",
-            lineNumber: 721,
+            lineNumber: 860,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/SectionCards.tsx",
-        lineNumber: 720,
+        lineNumber: 859,
         columnNumber: 5
     }, this);
 }
@@ -4176,7 +4556,8 @@ const ROBOT_TYPES = [
             'Vision-guided pick-and-place'
         ],
         environment: 'Smart factories & warehouses',
-        accent: 'cyan'
+        accent: 'cyan',
+        image: '/images/industrial-factory.jpg'
     },
     {
         id: 'humanoid',
@@ -4189,7 +4570,8 @@ const ROBOT_TYPES = [
             'General-purpose factory pilots'
         ],
         environment: 'Labs, factories & public venues',
-        accent: 'green'
+        accent: 'green',
+        image: '/images/humanoid-showcase.jpg'
     },
     {
         id: 'quadruped',
@@ -4202,7 +4584,8 @@ const ROBOT_TYPES = [
             'Search-and-rescue scouts'
         ],
         environment: 'Outdoor & uneven terrain',
-        accent: 'cyan'
+        accent: 'cyan',
+        image: '/images/type-quadruped.jpg'
     },
     {
         id: 'service',
@@ -4215,7 +4598,8 @@ const ROBOT_TYPES = [
             'Campus parcel couriers'
         ],
         environment: 'Hotels, malls, cafes & campuses',
-        accent: 'green'
+        accent: 'green',
+        image: '/images/everyday-life.jpg'
     },
     {
         id: 'medical',
@@ -4228,7 +4612,8 @@ const ROBOT_TYPES = [
             'Hospital logistics bots'
         ],
         environment: 'Hospitals & eldercare centers',
-        accent: 'amber'
+        accent: 'amber',
+        image: '/images/type-medical.jpg'
     },
     {
         id: 'agri',
@@ -4241,7 +4626,8 @@ const ROBOT_TYPES = [
             'Autonomous soil monitors'
         ],
         environment: 'Farms, orchards & skies',
-        accent: 'amber'
+        accent: 'amber',
+        image: '/images/type-agri.jpg'
     }
 ];
 const ROBOT_SYSTEMS = [

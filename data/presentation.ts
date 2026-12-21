@@ -33,6 +33,7 @@ export interface RobotCategory {
   examples: string[];
   environment: string;
   accent: 'green' | 'cyan' | 'amber';
+  image: string;
 }
 
 export interface RobotSystemStage {
@@ -278,6 +279,7 @@ export const ROBOT_TYPES: RobotCategory[] = [
     examples: ['6-axis welding arms', 'EV battery assembly lines', 'Vision-guided pick-and-place'],
     environment: 'Smart factories & warehouses',
     accent: 'cyan',
+    image: '/images/industrial-factory.jpg',
   },
   {
     id: 'humanoid',
@@ -288,6 +290,7 @@ export const ROBOT_TYPES: RobotCategory[] = [
     examples: ['Unitree G1 / H1', 'UBTECH Walker series', 'General-purpose factory pilots'],
     environment: 'Labs, factories & public venues',
     accent: 'green',
+    image: '/images/humanoid-showcase.jpg',
   },
   {
     id: 'quadruped',
@@ -298,6 +301,7 @@ export const ROBOT_TYPES: RobotCategory[] = [
     examples: ['Substation patrol bots', 'Tunnel & bridge inspection', 'Search-and-rescue scouts'],
     environment: 'Outdoor & uneven terrain',
     accent: 'cyan',
+    image: '/images/type-quadruped.jpg',
   },
   {
     id: 'service',
@@ -308,6 +312,7 @@ export const ROBOT_TYPES: RobotCategory[] = [
     examples: ['Hotel concierge bots', 'Restaurant dish runners', 'Campus parcel couriers'],
     environment: 'Hotels, malls, cafes & campuses',
     accent: 'green',
+    image: '/images/everyday-life.jpg',
   },
   {
     id: 'medical',
@@ -318,6 +323,7 @@ export const ROBOT_TYPES: RobotCategory[] = [
     examples: ['Assisted surgery arms', 'Stroke rehab exoskeletons', 'Hospital logistics bots'],
     environment: 'Hospitals & eldercare centers',
     accent: 'amber',
+    image: '/images/type-medical.jpg',
   },
   {
     id: 'agri',
@@ -328,6 +334,7 @@ export const ROBOT_TYPES: RobotCategory[] = [
     examples: ['Crop-mapping drones', 'Precision greenhouse bots', 'Autonomous soil monitors'],
     environment: 'Farms, orchards & skies',
     accent: 'amber',
+    image: '/images/type-agri.jpg',
   },
 ];
 
