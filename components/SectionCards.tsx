@@ -43,9 +43,27 @@ const SectionHeader = ({ section, isActive }: { section: SectionMeta; isActive: 
   </div>
 );
 
-function WhatIsRoboticsVisual() {
+interface CrossfadeSlide {
+  src: string;
+  alt: string;
+  label: string;
+  pill: string;
+  objectPosition?: 'center' | 'top';
+}
+
+function ScrollCrossfadeImage({
+  first,
+  second,
+  className = 'aspect-[16/10] w-full',
+  framed = true,
+}: {
+  first: CrossfadeSlide;
+  second: CrossfadeSlide;
+  className?: string;
+  framed?: boolean;
+}) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const [blend, setBlend] = useState(0); // 0 = hardware photo, 1 = AI humanoid photo
+  const [blend, setBlend] = useState(0);
   const [manualOverride, setManualOverride] = useState<number | null>(null);
 
   useEffect(() => {
@@ -54,8 +72,8 @@ function WhatIsRoboticsVisual() {
       if (!el) return;
       const rect = el.getBoundingClientRect();
       const vh = window.innerHeight || 800;
-      const start = vh * 0.55;
-      const end = vh * 0.12;
+      const start = vh * 0.58;
+      const end = vh * 0.14;
       const raw = (start - rect.top) / (start - end);
       const clamped = Math.max(0, Math.min(1, raw));
       setBlend(clamped);
@@ -68,44 +86,45 @@ function WhatIsRoboticsVisual() {
   }, []);
 
   const progress = manualOverride !== null ? manualOverride : blend;
-  const showingAI = progress >= 0.5;
+  const showingSecond = progress >= 0.5;
 
   return (
     <div
       ref={containerRef}
-      className="lg:col-span-6 image-frame aspect-[4/3] max-h-[480px] mx-auto w-full relative"
+      className={`${framed ? 'image-frame' : 'relative overflow-hidden bg-[#070c1c]'} ${className}`}
     >
-      {/* Image 1: Physical robot hardware */}
       <img
-        src="/images/future-robot.jpg"
-        alt="Exposed humanoid robot head, joints, and internal actuators"
-        className="absolute inset-0 w-full h-full object-cover object-top transition-all duration-500 ease-out"
+        src={first.src}
+        alt={first.alt}
+        className={`absolute inset-0 w-full h-full object-cover ${
+          first.objectPosition === 'top' ? 'object-top' : 'object-center'
+        } transition-all duration-500 ease-out`}
         style={{
           opacity: 1 - progress,
           transform: `scale(${1 + progress * 0.04})`,
         }}
       />
 
-      {/* Image 2: AI-powered cyber humanoid analyzing holographic data */}
       <img
-        src="/images/what-is-robotics-ai.jpg"
-        alt="Futuristic AI humanoid robot interacting with glowing holographic data charts"
-        className="absolute inset-0 w-full h-full object-cover object-top transition-all duration-500 ease-out"
+        src={second.src}
+        alt={second.alt}
+        className={`absolute inset-0 w-full h-full object-cover ${
+          second.objectPosition === 'top' ? 'object-top' : 'object-center'
+        } transition-all duration-500 ease-out`}
         style={{
           opacity: progress,
           transform: `scale(${1.04 - progress * 0.04})`,
         }}
       />
 
-      {/* Bottom overlay caption + manual pills + scroll progress bar */}
       <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/95 via-[#040711]/60 to-transparent p-4 pt-12">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="text-left">
             <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent-cyan)]">
-              {showingAI ? 'Scroll Reveal • 2 / 2' : 'Scroll to Reveal • 1 / 2'}
+              {showingSecond ? 'Scroll Reveal • 2 / 2' : 'Scroll to Reveal • 1 / 2'}
             </div>
             <div className="text-sm font-bold text-white">
-              {showingAI ? 'Embodied AI & Data Intelligence' : 'Physical Hardware & Actuators'}
+              {showingSecond ? second.label : first.label}
             </div>
           </div>
 
@@ -114,28 +133,27 @@ function WhatIsRoboticsVisual() {
               type="button"
               onClick={() => setManualOverride(0)}
               className={`px-2.5 py-1 rounded-md text-[11px] font-semibold border transition-colors cursor-pointer ${
-                !showingAI
+                !showingSecond
                   ? 'border-[var(--accent)] bg-[rgba(57,255,20,0.18)] text-[var(--accent)]'
                   : 'border-white/20 bg-black/40 text-[var(--muted)] hover:text-white'
               }`}
             >
-              01 Body
+              {first.pill}
             </button>
             <button
               type="button"
               onClick={() => setManualOverride(1)}
               className={`px-2.5 py-1 rounded-md text-[11px] font-semibold border transition-colors cursor-pointer ${
-                showingAI
+                showingSecond
                   ? 'border-[var(--accent-cyan)] bg-[rgba(0,229,255,0.2)] text-[var(--accent-cyan)]'
                   : 'border-white/20 bg-black/40 text-[var(--muted)] hover:text-white'
               }`}
             >
-              02 AI
+              {second.pill}
             </button>
           </div>
         </div>
 
-        {/* Thin scroll-driven crossfade meter */}
         <div className="mt-3 h-[2px] w-full bg-white/15 rounded-full overflow-hidden">
           <div
             className="h-full bg-gradient-to-r from-[var(--accent)] to-[var(--accent-cyan)] transition-all duration-150"
@@ -237,43 +255,21 @@ function SystemsPipeline() {
 
   return (
     <div className="space-y-6">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div className="image-frame aspect-[16/9] w-full">
-          <img
-            src="/images/ai-systems-chip.jpg"
-            alt="Central AI processor chip connected to multimodal robotic data streams"
-            className="w-full h-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent flex items-end p-5 text-left">
-            <div>
-              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent-cyan)]">
-                01 • Onboard AI Core
-              </div>
-              <span className="text-xs md:text-sm font-medium text-[#e0edf9]">
-                Multimodal processing linking vision, audio, code, and control loops
-              </span>
-            </div>
-          </div>
-        </div>
-
-        <div className="image-frame aspect-[16/9] w-full">
-          <img
-            src="/images/robot-network-swarm.jpg"
-            alt="Network of connected robots coordinated around a central glowing controller node"
-            className="w-full h-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent flex items-end p-5 text-left">
-            <div>
-              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
-                02 • Connected Coordination
-              </div>
-              <span className="text-xs md:text-sm font-medium text-[#e0edf9]">
-                Centralized &amp; networked communication across fleets of robots
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
+      <ScrollCrossfadeImage
+        className="aspect-[16/9] max-h-[420px] w-full max-w-4xl mx-auto"
+        first={{
+          src: '/images/ai-systems-chip.jpg',
+          alt: 'Central AI processor chip connected to multimodal robotic data streams',
+          label: 'Onboard AI Core & Multimodal Loops',
+          pill: '01 Core',
+        }}
+        second={{
+          src: '/images/robot-network-swarm.jpg',
+          alt: 'Network of connected robots coordinated around a central glowing controller node',
+          label: 'Connected Robot Coordination',
+          pill: '02 Network',
+        }}
+      />
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         {ROBOT_SYSTEMS.map((item, idx) => {
@@ -406,7 +402,23 @@ export default function SectionRenderer({ section, isActive, goToSection }: Sect
         <div className="max-w-7xl mx-auto">
           <SectionHeader section={section} isActive={isActive} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <WhatIsRoboticsVisual />
+            <ScrollCrossfadeImage
+              className="lg:col-span-6 aspect-[4/3] max-h-[480px] mx-auto w-full"
+              first={{
+                src: '/images/future-robot.jpg',
+                alt: 'Exposed humanoid robot head, joints, and internal actuators',
+                label: 'Physical Hardware & Actuators',
+                pill: '01 Body',
+                objectPosition: 'top',
+              }}
+              second={{
+                src: '/images/what-is-robotics-ai.jpg',
+                alt: 'Futuristic AI humanoid robot interacting with glowing holographic data charts',
+                label: 'Embodied AI & Data Intelligence',
+                pill: '02 AI',
+                objectPosition: 'top',
+              }}
+            />
             <div className="lg:col-span-6 space-y-4 text-left">
               {[
                 { badge: '01 • SENSE', title: 'Perceive Reality', desc: 'Cameras, LiDAR, force, and thermal sensors translate the physical environment into structured data.' },
@@ -458,42 +470,21 @@ export default function SectionRenderer({ section, isActive, goToSection }: Sect
       <section id="section-5" className="section py-20 md:py-28 px-5 md:px-8">
         <div className="max-w-7xl mx-auto">
           <SectionHeader section={section} isActive={isActive} />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
-            <div className="image-frame aspect-[16/9]">
-              <img
-                src="/images/shanghai-night.jpg"
-                alt="Shanghai Pudong skyline illuminated at night"
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/25 to-transparent flex items-end p-5 text-left">
-                <div>
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
-                    Shanghai • Innovation Hub
-                  </span>
-                  <p className="text-base md:text-lg font-bold text-white mt-0.5">
-                    Pudong &amp; AI Research Corridor
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="image-frame aspect-[16/9]">
-              <img
-                src="/images/china-shenzhen.jpg"
-                alt="Shenzhen High-Tech Park in Nanshan District at night"
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/25 to-transparent flex items-end p-5 text-left">
-                <div>
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent-cyan)]">
-                    Shenzhen • Hardware Capital
-                  </span>
-                  <p className="text-base md:text-lg font-bold text-white mt-0.5">
-                    Nanshan High-Tech &amp; Robotics Cluster
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+          <ScrollCrossfadeImage
+            className="aspect-[21/9] min-h-[260px] max-h-[420px] w-full mb-8"
+            first={{
+              src: '/images/shanghai-night.jpg',
+              alt: 'Shanghai Pudong skyline illuminated at night',
+              label: 'Shanghai • Pudong & AI Research Corridor',
+              pill: '01 Shanghai',
+            }}
+            second={{
+              src: '/images/china-shenzhen.jpg',
+              alt: 'Shenzhen High-Tech Park in Nanshan District at night',
+              label: 'Shenzhen • Nanshan High-Tech & Robotics Cluster',
+              pill: '02 Shenzhen',
+            }}
+          />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 text-left">
             {CHINA_PILLARS.map((pillar) => (
               <div key={pillar.title} className="glass card-interactive rounded-2xl p-6">
@@ -517,32 +508,22 @@ export default function SectionRenderer({ section, isActive, goToSection }: Sect
         <div className="max-w-7xl mx-auto">
           <SectionHeader section={section} isActive={isActive} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
-              <div className="image-frame aspect-[16/10]">
-                <img
-                  src="/images/humanoid-showcase.jpg"
-                  alt="Humanoid interactive robot close-up"
-                  className="w-full h-full object-cover object-top"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/40 to-transparent p-3.5 text-left">
-                  <span className="text-[11px] text-[#cfe0f5]">
-                    Humanoid interaction platform (Pepper)
-                  </span>
-                </div>
-              </div>
-              <div className="image-frame aspect-[16/10]">
-                <img
-                  src="/images/humanoid-unitree.jpg"
-                  alt="Unitree A1 quadruped robot alongside mobile robots at exhibition"
-                  className="w-full h-full object-cover object-center"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/90 via-[#040711]/40 to-transparent p-3.5 text-left">
-                  <span className="text-[11px] text-[#cfe0f5]">
-                    Unitree A1 (right) &amp; mobile robotics exhibition
-                  </span>
-                </div>
-              </div>
-            </div>
+            <ScrollCrossfadeImage
+              className="lg:col-span-5 aspect-[4/3] max-h-[460px] w-full"
+              first={{
+                src: '/images/humanoid-showcase.jpg',
+                alt: 'Humanoid interactive robot close-up',
+                label: 'Humanoid Interaction Platform (Pepper)',
+                pill: '01 Humanoid',
+                objectPosition: 'top',
+              }}
+              second={{
+                src: '/images/humanoid-unitree.jpg',
+                alt: 'Unitree A1 quadruped robot alongside mobile robots at exhibition',
+                label: 'Unitree A1 & Mobile Robotics Exhibition',
+                pill: '02 Unitree',
+              }}
+            />
             <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-5 text-left">
               {HUMANOID_COMPARISON.map((item) => (
                 <div
@@ -600,32 +581,21 @@ export default function SectionRenderer({ section, isActive, goToSection }: Sect
                 </div>
               ))}
             </div>
-            <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4 order-1 lg:order-2">
-              <div className="image-frame aspect-[16/9]">
-                <img
-                  src="/images/industrial-line-2.jpg"
-                  alt="Synchronized industrial robotic arms assembling a vehicle chassis"
-                  className="w-full h-full object-cover object-center"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent p-3.5 text-left">
-                  <span className="text-[11px] text-[#dbe8f7]">
-                    Synchronized multi-arm body assembly line
-                  </span>
-                </div>
-              </div>
-              <div className="image-frame aspect-[16/9]">
-                <img
-                  src="/images/industrial-factory.jpg"
-                  alt="Industrial welding robot arm on an automated rail"
-                  className="w-full h-full object-cover object-center"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent p-3.5 text-left">
-                  <span className="text-[11px] text-[#dbe8f7]">
-                    High-precision automated welding cell
-                  </span>
-                </div>
-              </div>
-            </div>
+            <ScrollCrossfadeImage
+              className="lg:col-span-6 aspect-[4/3] max-h-[440px] w-full order-1 lg:order-2"
+              first={{
+                src: '/images/industrial-line-2.jpg',
+                alt: 'Synchronized industrial robotic arms assembling a vehicle chassis',
+                label: 'Synchronized Multi-Arm Assembly Line',
+                pill: '01 Assembly',
+              }}
+              second={{
+                src: '/images/industrial-factory.jpg',
+                alt: 'Industrial welding robot arm on an automated rail',
+                label: 'High-Precision Automated Welding Cell',
+                pill: '02 Welding',
+              }}
+            />
           </div>
         </div>
       </section>
@@ -639,32 +609,21 @@ export default function SectionRenderer({ section, isActive, goToSection }: Sect
         <div className="max-w-7xl mx-auto">
           <SectionHeader section={section} isActive={isActive} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
-              <div className="image-frame aspect-[16/10]">
-                <img
-                  src="/images/everyday-life.jpg"
-                  alt="Autonomous white delivery robot courier"
-                  className="w-full h-full object-cover object-center"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent p-3.5 text-left">
-                  <span className="text-[11px] text-[#dbe8f7]">
-                    Autonomous last-mile delivery courier
-                  </span>
-                </div>
-              </div>
-              <div className="image-frame aspect-[16/10]">
-                <img
-                  src="/images/everyday-delivery-2.jpg"
-                  alt="Sidewalk food delivery robot with LiDAR dome and glowing LED eyes"
-                  className="w-full h-full object-cover object-center"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#040711]/85 via-transparent to-transparent p-3.5 text-left">
-                  <span className="text-[11px] text-[#dbe8f7]">
-                    Urban sidewalk food &amp; parcel delivery bot
-                  </span>
-                </div>
-              </div>
-            </div>
+            <ScrollCrossfadeImage
+              className="lg:col-span-5 aspect-[4/3] max-h-[440px] w-full"
+              first={{
+                src: '/images/everyday-life.jpg',
+                alt: 'Autonomous white delivery robot courier',
+                label: 'Autonomous Last-Mile Delivery Courier',
+                pill: '01 Courier',
+              }}
+              second={{
+                src: '/images/everyday-delivery-2.jpg',
+                alt: 'Sidewalk food delivery robot with LiDAR dome and glowing LED eyes',
+                label: 'Urban Sidewalk Food & Parcel Bot',
+                pill: '02 Sidewalk',
+              }}
+            />
             <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
               {EVERYDAY_SECTORS.map((item) => (
                 <div key={item.title} className="glass card-interactive rounded-xl p-5">
@@ -734,32 +693,22 @@ export default function SectionRenderer({ section, isActive, goToSection }: Sect
           <SectionHeader section={section} isActive={isActive} />
           <div className="glass-strong rounded-3xl overflow-hidden text-left">
             <div className="border-b border-[var(--glass-border)] bg-[#060a18]">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-0.5">
-                <div className="relative aspect-[16/9] overflow-hidden">
-                  <img
-                    src="/images/ai-agents-case-study.jpg"
-                    alt="Interconnected holographic AI agents linked around a central server rack"
-                    className="w-full h-full object-cover object-center"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#080d1c]/90 via-transparent to-transparent p-4">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent-cyan)]">
-                      Multi-Agent Network
-                    </span>
-                  </div>
-                </div>
-                <div className="relative aspect-[16/9] overflow-hidden">
-                  <img
-                    src="/images/ai-agents-2.jpg"
-                    alt="Dark glowing AI server towers connected to a city network"
-                    className="w-full h-full object-cover object-center"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#080d1c]/90 via-transparent to-transparent p-4">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
-                      Compute &amp; Containment
-                    </span>
-                  </div>
-                </div>
-              </div>
+              <ScrollCrossfadeImage
+                framed={false}
+                className="aspect-[16/9] max-h-[420px] w-full border-b border-[var(--glass-border)]"
+                first={{
+                  src: '/images/ai-agents-case-study.jpg',
+                  alt: 'Interconnected holographic AI agents linked around a central server rack',
+                  label: 'Multi-Agent Network & Collaboration',
+                  pill: '01 Agents',
+                }}
+                second={{
+                  src: '/images/ai-agents-2.jpg',
+                  alt: 'Dark glowing AI server towers connected to a city network',
+                  label: 'Compute Infrastructure & Containment',
+                  pill: '02 Compute',
+                }}
+              />
               <div className="flex flex-wrap items-center justify-between gap-4 px-6 py-5 md:px-8">
                 <div>
                   <div className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent-amber)]">
